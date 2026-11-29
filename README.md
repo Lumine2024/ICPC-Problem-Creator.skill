@@ -158,7 +158,7 @@ if ($LASTEXITCODE -ne 0) { throw '验题失败；查看 run-all-tests.log' }
 先安装：
 
 ```bash
-git clone https://github.io/Lumine2024/ICPC-Problem-Creator.skill.git
+git clone https://github.com/Lumine2024/ICPC-Problem-Creator.skill.git
 cd ICPC-Problem-Creator.skill
 npx skills add .
 ```
